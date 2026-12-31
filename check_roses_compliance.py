@@ -356,7 +356,7 @@ def check_dapr_words(doc, ps_file, pn, stm_pages, ref_pages, output):
       pi_orgs.remove('THE')
 
     ### GET ALL DAPR WORDS
-    dw_gp = ['she', 'he', 'her', 'hers', 'his', 'him']
+    dw_gp = ['she', 'he', 'her', 'hers', 'his', 'him', 'we', 'our', 'us']
     dw = dw_gp + pi_orgs + pi_name + pi_city
     dw = np.unique(dw).tolist()
 
